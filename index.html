@@ -59,8 +59,39 @@
         </ul>
       </nav>
     </div>
-    <img class="portrait" src="assets/andrea-papini.jpg" width="1280" height="1414"
-         alt="Andrea Papini looking out of a window">
+    <div class="portrait-frame">
+      <button class="portrait-toggle" type="button" hidden aria-pressed="false"
+              aria-controls="arthur-animation" aria-label="Play the animation of Arthur"
+              title="Play the animation of Arthur"></button>
+      <img class="portrait" src="assets/andrea-papini.jpg" width="1280" height="1414"
+           alt="Andrea Papini looking out of a window">
+      <img class="portrait-animation" id="arthur-animation" hidden
+           data-src="assets/dahliabunni.gif" width="498" height="278"
+           alt="Arthur blinks while holding a blue cup">
+    </div>
   </main>
+  <script>
+    const toggle = document.querySelector('.portrait-toggle');
+    const animation = document.getElementById('arthur-animation');
+
+    function showAnimation(playing) {
+      toggle.setAttribute('aria-pressed', String(playing));
+      toggle.title = playing ? 'Show the portrait again' : 'Play the animation of Arthur';
+      animation.hidden = !playing;
+      if (playing) {
+        animation.src = animation.dataset.src;
+      } else {
+        animation.removeAttribute('src');
+      }
+    }
+
+    toggle.addEventListener('click', () => {
+      showAnimation(toggle.getAttribute('aria-pressed') === 'false');
+    });
+    animation.addEventListener('error', () => {
+      if (toggle.getAttribute('aria-pressed') === 'true') showAnimation(false);
+    });
+    toggle.hidden = false;
+  </script>
 </body>
 </html>
