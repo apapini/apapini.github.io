@@ -205,11 +205,11 @@ a:hover {
 
 .portrait-animation {
   position: absolute;
-  top: 50%;
-  left: 0;
-  transform: translateY(-50%);
+  inset: 0;
   width: 100%;
-  height: auto;
+  height: 100%;
+  object-fit: cover;
+  object-position: 55% center;
   border-radius: 1rem;
 }
 
