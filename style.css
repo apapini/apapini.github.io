@@ -1,28 +1,28 @@
 /* Change the two palettes here to update every page. */
 :root {
   color-scheme: light;
-  --background: #c6533f;
-  --paper: #f7eedb;
-  --ink: #3a231f;
-  --heading: #b93424;
-  --link: #a32d23;
-  --quiet: #654d42;
-  --rule: rgb(58 35 31 / 32%);
-  --edge: rgb(95 26 18 / 30%);
-  --shadow: 0 2px 6px rgb(95 26 18 / 8%), inset 0 1px rgb(255 255 255 / 40%);
+  --background: #667A94;
+  --paper: #F6F0E5;
+  --ink: #293244;
+  --heading: #364D6C;
+  --link: #8A4B36;
+  --quiet: #536176;
+  --rule: rgb(41 50 68 / 29%);
+  --edge: rgb(37 51 72 / 33%);
+  --shadow: 0 2px 6px rgb(34 47 67 / 12%), inset 0 1px rgb(255 255 255 / 45%);
 }
 
 @media (prefers-color-scheme: dark) {
   :root {
     color-scheme: dark;
-    --background: #090807;
-    --paper: #1c1815;
-    --ink: #eee9db;
-    --heading: #eee9db;
-    --link: #d8bc75;
-    --quiet: #c6baaa;
-    --rule: rgb(238 233 219 / 26%);
-    --edge: #393120;
+    --background: #121925;
+    --paper: #232E40;
+    --ink: #F1EBDE;
+    --heading: #F1EBDE;
+    --link: #E6BA82;
+    --quiet: #B9C3D1;
+    --rule: rgb(223 232 245 / 25%);
+    --edge: #43536A;
     --shadow: none;
   }
 }
