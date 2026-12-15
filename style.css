@@ -74,6 +74,10 @@ address {
   font-style: normal;
 }
 
+.office-address {
+  margin-top: 0.75em;
+}
+
 a {
   color: var(--link);
   text-underline-offset: 0.15em;
@@ -167,24 +171,86 @@ a:hover {
   font-size: 1.25rem;
 }
 
-.profiles {
+.office {
+  margin: 0.65rem 0 0.5rem;
+  font-size: 1rem;
+  line-height: 1.3;
+}
+
+.office a {
   display: flex;
+  width: fit-content;
+  align-items: flex-start;
+  gap: 0.36rem;
+}
+
+.office svg {
+  flex: none;
+  margin-top: 0.16rem;
+  color: var(--link);
+}
+
+.street {
+  white-space: nowrap;
+}
+
+.icon-row {
+  display: flex;
+  align-items: center;
   flex-wrap: wrap;
-  gap: 0.12rem 0;
+  gap: 0.1rem;
   list-style: none;
   padding: 0;
-  margin: 0.48rem 0 0;
+  margin: 0 0 0 -0.375rem;
   font-size: 1rem;
 }
 
-.profiles li + li::before {
-  content: "·";
-  margin: 0 0.35em;
-  color: var(--quiet);
+.icon-row a {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 2.125rem;
+  min-height: 2.125rem;
+  gap: 0.32rem;
+}
+
+.icon-row svg {
+  flex: none;
+}
+
+.icon-row img {
+  width: 1.1875rem;
+  height: 1.1875rem;
+}
+
+.icon-row a:hover svg,
+.icon-row a:focus-visible svg,
+.icon-row a:hover img,
+.icon-row a:focus-visible img {
+  transform: scale(1.12);
+}
+
+.profiles li:last-child a {
+  padding-left: 0.36rem;
+}
+
+.interests {
+  justify-content: center;
+  gap: 0.45rem;
+  margin: 0.55rem 0 0;
+}
+
+.interests a {
+  color: var(--ink);
+}
+
+.interests a:hover,
+.interests a:focus-visible {
+  color: var(--link);
 }
 
 .home-nav {
-  margin: 2.45rem 0 2.5rem;
+  margin: 1.75rem 0 0;
 }
 
 .home-nav ul {
@@ -198,9 +264,14 @@ a:hover {
   line-height: 1.17;
 }
 
+.portrait-column {
+  align-self: center;
+  width: 100%;
+  min-width: 0;
+}
+
 .portrait-frame {
   position: relative;
-  align-self: center;
   width: 100%;
   border-radius: 1rem;
   -webkit-touch-callout: none;
@@ -492,8 +563,13 @@ ol.entries li::marker {
     padding: 0;
   }
 
+  .icon-row a {
+    min-width: clamp(2rem, 9.5vw, 2.5rem);
+    min-height: 2.5rem;
+  }
+
   .home-nav {
-    margin: 1.6rem 0 0;
+    margin-top: 1rem;
   }
 
   .home-nav a {
@@ -501,7 +577,7 @@ ol.entries li::marker {
     padding-block: 0.12rem;
   }
 
-  .portrait-frame {
+  .portrait-column {
     width: min(100%, 16rem);
     justify-self: center;
   }
@@ -511,14 +587,6 @@ ol.entries li::marker {
   .panel {
     padding: 1.25rem;
     border-radius: 1.2rem;
-  }
-
-  .profiles {
-    gap: 0.18rem 0.65rem;
-  }
-
-  .profiles li + li::before {
-    display: none;
   }
 
   .page-head {
