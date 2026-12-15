@@ -16,20 +16,24 @@ The pages use relative links so either address works. There are no packages to i
 | File | Contents |
 | --- | --- |
 | `index.html` | Profile card, affiliations, contact and navigation |
-| `about.html` | Biography and news, including the Pisa appointment announcement |
+| `about.html` | Biography, OTODDLE project and news |
 | `research.html` | Papers, code links, theses and the earlier preprint |
 | `teaching.html` | Courses, course pages and teaching roles |
 | `supervision.html` | Student projects, both project briefs and supervision enquiries |
 | `cv.html` | Full CV, with a print view that expands all sections |
 | `style.css` | Shared layout, typography, and light and dark colors |
 | `details.js` | Opens deep-linked sections and expands the complete document for printing |
-| `assets/` | Portrait, four illustrations and two project PDFs |
+| `assets/` | Portrait, hover animation, four illustrations and two project PDFs |
 
 To add a paper, copy a list item in the appropriate section of `research.html` and update its title, authors, venue and links. To change the homepage portrait, replace `assets/andrea-papini.jpg` and update its image description in `index.html`.
 
+Hover over the portrait, focus it with Tab, or press and hold on a touchscreen to play `assets/dahliabunni.gif`. Moving away, releasing the touch or pressing Escape restores the photo.
+
+To change the email address, update the `mailto:` links in `index.html`, `about.html`, `supervision.html` and `cv.html`. The envelope icon uses the current theme's link color.
+
 ## Notes on the port
 
-- The homepage follows the Chalmers and Gothenburg affiliation on the original site. The announced December 2026 move to Pisa appears under **About & news**.
+- The homepage, biography and CV list the University of Pisa appointment from December 2026. The teaching and supervision pages include the earlier work in Gothenburg.
 - The bibliography follows the Research page in the main Google Sites menu. The older list linked from the homepage also contained a [withdrawn preprint](https://arxiv.org/abs/2007.05855), which appears under **Earlier preprint**.
 - The TraceSphere code address printed in the Cohen–Müller–Papini preprint returned 404 during the migration. The paper link works. The research page notes the unavailable repository and keeps its URL in an HTML comment for future updates.
 - The CV uses the title on the master’s thesis cover and the dates in the [organizers’ archive for TuBA 2024](https://indico.sns.it/event/62/page/8-past-events-2024). Bibliographic titles and venue details were checked against the linked records.
