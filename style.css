@@ -2,6 +2,7 @@
 :root {
   color-scheme: light;
   --background: #667A94;
+  --cherub-ink: rgb(11 34 63 / 43%);
   --paper: #F6F0E5;
   --ink: #293244;
   --heading: #364D6C;
@@ -16,6 +17,7 @@
   :root {
     color-scheme: dark;
     --background: #121925;
+    --cherub-ink: rgb(230 186 130 / 25%);
     --paper: #232E40;
     --ink: #F1EBDE;
     --heading: #F1EBDE;
@@ -106,10 +108,55 @@ a:hover {
   padding: 1.6875rem;
 }
 
-/* The homepage card has a 600px interior split 60/40. */
-.home-card {
+/* The ornaments sit behind the opaque card, entirely in the blue margins. */
+.home-stage {
+  position: relative;
   width: min(41rem, calc(100% - 2rem));
   margin: clamp(2rem, calc(14vw - 1.75rem), 15rem) auto 3rem;
+}
+
+@media screen and (min-width: 52rem) and (forced-colors: none) {
+  .home-stage {
+    --cherub-size: min(16rem, calc(50vw - 21.75rem));
+    --cherub-shape: url("cherubino.png");
+  }
+
+  .home-stage::before,
+  .home-stage::after {
+    content: "";
+    position: absolute;
+    width: var(--cherub-size);
+    height: var(--cherub-size);
+    pointer-events: none;
+    background: var(--cherub-ink);
+    -webkit-mask: var(--cherub-shape) center / contain no-repeat;
+    mask: var(--cherub-shape) center / contain no-repeat;
+  }
+
+  .home-stage::before {
+    top: 0;
+    right: 0;
+    transform: translate(79%, -41%) rotate(-18deg);
+  }
+
+  .home-stage::after {
+    bottom: 0;
+    left: 0;
+    transform: translate(-79%, 34%) rotate(18deg);
+  }
+
+  @supports not ((mask-image: none) or (-webkit-mask-image: none)) {
+    .home-stage::before,
+    .home-stage::after {
+      display: none;
+    }
+  }
+}
+
+/* The homepage card has a 600px interior split 60/40. */
+.home-card {
+  position: relative;
+  z-index: 1;
   display: grid;
   grid-template-columns: minmax(0, 3fr) minmax(0, 2fr);
   align-items: start;
@@ -548,15 +595,18 @@ ol.entries li::marker {
 }
 
 @media (max-width: 43.75rem) {
-  .home-card,
+  .home-stage,
   .sheet {
     margin: 1.5rem auto;
+  }
+
+  .home-stage {
+    width: min(28rem, calc(100% - 2rem));
   }
 
   .home-card {
     grid-template-columns: 1fr;
     gap: 1.25rem;
-    width: min(28rem, calc(100% - 2rem));
   }
 
   .identity {
