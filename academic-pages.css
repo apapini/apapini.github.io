@@ -1,0 +1,314 @@
+/* Research, Teaching and Supervision. Load after style.css.
+   These pages share the site's existing light and dark palettes. */
+.inner-page.sheet {
+  width: min(49rem, calc(100% - 2rem));
+  padding: 1.65rem 2.15rem 2rem;
+  margin: 2.7rem auto;
+  font-size: 1.125rem;
+  line-height: 1.42;
+}
+.inner-page h1 {
+  font-size: 2.1rem;
+  line-height: 1.13;
+  color: var(--ink);
+}
+.inner-page h2 {
+  font-size: 1.5rem;
+  margin: 0 0 .72rem;
+  color: var(--heading);
+}
+.inner-page h3 {
+  font-size: 1.225rem;
+  color: var(--ink);
+  line-height: 1.24;
+}
+.inner-page p { margin: .52em 0; }
+.inner-page a { text-decoration-thickness: 1px; text-underline-offset: .16em; }
+.inner-page .page-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: .3rem .6rem;
+  padding: 0 0 1.1rem;
+  border-bottom: 1px solid var(--rule);
+  margin-bottom: 1.45rem;
+}
+.inner-page .back {
+  font-size: 1.09rem;
+  white-space: nowrap;
+  text-decoration: none;
+}
+.inner-page .back span { display: inline-block; margin-right: .2rem; }
+.inner-page .back:hover { text-decoration: underline; }
+.inner-page .page-nav {
+  margin: 0;
+  border-top: 0;
+  padding: 0;
+}
+.inner-page .page-nav ul { gap: .4rem 1.2rem; }
+.inner-page .page-nav a { font-size: 1.03rem; }
+.inner-page .page-nav a[aria-current] { text-underline-offset: .35em; }
+.inner-page .small-menu { display: none; }
+.inner-page .opening {
+  display: grid;
+  grid-template-columns: minmax(0,1fr) 10.6rem;
+  gap: .55rem 1.45rem;
+  align-items: center;
+  margin-bottom: 1.1rem;
+}
+.inner-page .opening>h1 {
+  grid-column: 1;
+  grid-row: 1;
+  align-self: end;
+}
+.inner-page .opening>.copy {
+  grid-column: 1;
+  grid-row: 2;
+  align-self: start;
+}
+.inner-page .opening img {
+  grid-column: 2;
+  grid-row: 1 / 3;
+  width: 100%;
+  border-radius: .8rem;
+  align-self: center;
+}
+.inner-page .copy>:first-child { margin-top: 0; }
+.inner-page .copy>:last-child { margin-bottom: 0; }
+.inner-page .copy p+p { margin-top: .65rem; }
+.inner-page .opening+.jump { margin-top: -.15rem; }
+.inner-page .jump {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .45rem 1.26rem;
+  margin: 1.1rem 0 1.25rem;
+  font-size: 1.0625rem;
+}
+.inner-page .jump a { text-decoration: none; }
+.inner-page .jump a:hover { text-decoration: underline; }
+.inner-page .jump span { margin-left: .10rem; font-size: 1rem; }
+.inner-page .section {
+  border-top: 1px solid var(--rule);
+  padding-top: 1.1rem;
+  margin: 1.32rem 0 0;
+}
+.inner-page .dated {
+  display: grid;
+  grid-template-columns: 3.3rem minmax(0,1fr);
+  gap: 1rem;
+  align-items: start;
+}
+.inner-page .long-date { grid-template-columns: 7.45rem minmax(0,1fr); gap: 1.1rem; }
+.inner-page .dated+.dated { margin-top: 1.18rem; }
+.inner-page .date {
+  font-style: italic;
+  color: var(--quiet);
+  font-size: 1.03rem;
+  margin: .1rem 0 0;
+  line-height: 1.3;
+}
+.inner-page .dated p, .inner-page .project p { margin: .28rem 0 0; }
+.inner-page .dated .date { margin: .06rem 0 0; }
+.inner-page .dated h3 a,.inner-page .project h3 a { text-decoration: none; }
+.inner-page h3 a:hover { text-decoration: underline; }
+.inner-page .meta { font-size: 1rem; line-height: 1.4; }
+.inner-page .meta a { white-space: normal; }
+.inner-page .resource-links { gap: .2rem 1.2rem; align-items: center; }
+.inner-page .list-set { margin-top: 1.3rem; }
+.inner-page .list-set>h2 { margin-bottom: .55rem; }
+.inner-page .fold { margin: 0; border-bottom: 1px solid var(--rule); }
+.inner-page .list-set>.fold:first-of-type { border-top: 1px solid var(--rule); }
+.inner-page .fold>summary {
+  font-size: 1.17rem;
+  padding: .76rem 2.25rem .75rem 0;
+  color: var(--ink);
+}
+.inner-page .fold>summary:hover { color: var(--link); }
+.inner-page .fold>summary::after { color: var(--link); right: .22rem; }
+.inner-page .fold .qty {
+  font-size: .98rem;
+  font-style: italic;
+  color: var(--quiet);
+  margin-left: .4rem;
+}
+.inner-page .fold-content {
+  border: 0;
+  padding: 0;
+  margin: .2rem 0 1.15rem;
+}
+.inner-page .fold-content h3 { font-size: 1.17rem; }
+.inner-page .fold-content h3:first-child { margin-top: .5rem; }
+.inner-page .fold-content .meta { margin: .25rem 0; }
+.inner-page .fold-content li { margin: 0 0 1.05rem; }
+.inner-page li>p+p { margin-top: .25rem; }
+.inner-page .plain-link svg {
+  flex: none;
+  width: 1.18rem;
+  height: 1.18rem;
+}
+.inner-page .invitation { margin: .5rem 0 0; }
+.inner-page .invitation a { min-height: 1.9rem; font-size: 1.08rem; }
+.inner-page .block-link { margin: 1.1rem 0 .1rem; }
+.inner-page :is(h1,h2,h3,summary) { text-wrap: pretty; }
+.inner-page details>summary { cursor: pointer; }
+
+@media (max-width: 47rem) {
+  .inner-page.sheet { padding: 1.3rem 1.55rem 1.65rem; margin: 1.5rem auto; }
+  .inner-page .page-top {
+    position: relative;
+    display: block;
+    padding: 0 0 .62rem;
+    margin-bottom: 1.03rem;
+  }
+  .inner-page .page-top>.page-nav { display: none; }
+  .inner-page .small-menu { display: block; position: relative; }
+  .inner-page .small-menu summary {
+    display: block;
+    position: absolute;
+    bottom: 100%;
+    right: 0;
+    line-height: 2.5rem;
+    list-style: none;
+    color: var(--link);
+    font-size: 1.03rem;
+  }
+  .inner-page .small-menu summary::-webkit-details-marker { display: none; }
+  .inner-page .small-menu summary::after { content: " +"; }
+  .inner-page .small-menu[open] summary::after { content: " −"; }
+  .inner-page .small-menu .page-nav { padding: .25rem 0 .45rem; }
+  .inner-page .small-menu ul { display: block; }
+  .inner-page .small-menu a { display: block; line-height: 2.6rem; }
+  .inner-page .back { line-height: 2.5rem; display: inline-block; }
+  .inner-page .opening { grid-template-columns: minmax(0,1fr) 8.3rem; gap: .7rem 1.15rem; }
+}
+
+
+@media (max-width: 35rem) {
+  .inner-page.sheet {
+    width: calc(100% - 2rem);
+    margin: 1.2rem auto;
+    padding: .87rem 1.25rem 1.3rem;
+    font-size: 1.1rem;
+    line-height: 1.39;
+  }
+  .inner-page h1 { font-size: 1.86rem; }
+  .inner-page h2 { font-size: 1.385rem; }
+  .inner-page h3 { font-size: 1.2rem; }
+  .inner-page .opening {
+    grid-template-columns: minmax(0,1fr) 6.35rem;
+    gap: .85rem .82rem;
+    margin: 0 0 .87rem;
+  }
+  .inner-page .opening>h1 { align-self: center; }
+  .inner-page .opening img {
+    grid-row: 1;
+    grid-column: 2;
+    border-radius: .54rem;
+  }
+  .inner-page .opening>.copy { grid-column: 1 / 3; grid-row: 2; }
+  .inner-page .jump {
+    font-size: 1rem;
+    justify-content: flex-start;
+    column-gap: 1rem;
+    row-gap: 0;
+    margin: .12rem 0 .5rem;
+  }
+  .inner-page .jump a { display: inline-block; line-height: 2.5rem; }
+  .inner-page .section { margin-top: 1.1rem; padding-top: .93rem; }
+  .inner-page .dated { display: block; }
+  .inner-page .date { font-size: .99rem; }
+  .inner-page .dated .date { margin-bottom: .21rem; line-height: 1.35; }
+  .inner-page .dated+.dated { margin-top: 1.21rem; }
+  .inner-page .resource-links { column-gap: .94rem; }
+  .inner-page .resource-links a { padding: .33rem 0; }
+  .inner-page .invitation a,.inner-page .plain-link { min-height: 2.46rem; }
+  .inner-page .fold>summary { font-size: 1.13rem; }
+  .inner-page .list-set { margin-top: 1rem; }
+}
+
+
+@media (max-width: 23rem) {
+  .inner-page.sheet { padding: .73rem 1rem 1.1rem; width: calc(100% - 1.4rem); }
+  .inner-page .opening { grid-template-columns: minmax(0,1fr) 5.25rem; }
+  .inner-page .jump { column-gap: .7rem; }
+  .inner-page .jump span { display: none; }
+}
+
+.inner-page .page-top>.page-nav ul { flex-wrap: nowrap; white-space: nowrap; }
+.inner-page .plain-link {
+  display: inline-block;
+  white-space: nowrap;
+  line-height: 2rem;
+}
+.inner-page .plain-link svg {
+  display: inline-block;
+  vertical-align: -.22rem;
+  margin-right: .16rem;
+}
+.inner-page .invitation { line-height: 1.2; }
+.inner-page .list-set+.section { border-top: none; padding-top: .35rem; }
+.inner-page .fold-content li:last-child { margin-bottom: 0; }
+.inner-page .page-top .small-menu summary { top: -2.5rem; bottom: auto; }
+
+@media (max-width: 35rem) {
+  .inner-page .plain-link { line-height: 2.44rem; }
+  .inner-page .list-set+.section { padding-top: 0; }
+}
+
+.inner-page .page-top>.page-nav { flex: 1 0 25.5rem; min-width: 0; }
+.inner-page .page-top>.page-nav ul { justify-content: flex-end; }
+.inner-page .jump+.research-topics { margin-top: 0; }
+.inner-page .research-topics+.section { padding-top: 0; margin-top: 1.28rem; }
+.inner-page #earlier-teaching .dated h3 {
+  margin: 0;
+  font-size: 1.225rem;
+  font-weight: normal;
+}
+.inner-page #earlier-teaching .dated .meta { margin: .28rem 0 0; }
+.inner-page #earlier-teaching .fold-content { margin: .47rem 0 1.15rem; }
+.inner-page .proposal-note { margin: 0 0 1.15rem; }
+.inner-page .project+.project {
+  padding-top: 1.15rem;
+  margin-top: 1.05rem;
+  border-top: 1px solid var(--rule);
+}
+.inner-page .project .resource-links { gap: .22rem 1rem; }
+
+@media (max-width: 35rem) {
+  .inner-page .research-topics+.section { margin-top: 1rem; }
+  .inner-page .project .resource-links { column-gap: .7rem; }
+}
+
+/* Keep the subject beside its paper on wide screens and above it on phones. */
+.inner-page .highlight {
+  grid-template-columns: 7.25rem minmax(0, 1fr);
+  column-gap: 1.15rem;
+}
+.inner-page .highlight .date {
+  line-height: 1.25;
+  text-wrap: balance;
+  color: var(--heading);
+}
+.inner-page .highlight h3 { text-wrap: balance; }
+.inner-page .highlight .meta { margin-top: .38rem; }
+.inner-page .highlight + .highlight { margin-top: 1.45rem; }
+@media (max-width: 35rem) {
+  .inner-page .highlight .date { margin-bottom: .23rem; }
+  .inner-page .highlight + .highlight { margin-top: 1.24rem; }
+}
+
+@media print {
+  .inner-page.sheet {
+    --heading: black;
+    --link: black;
+    margin: 0;
+    width: auto;
+    padding: 0;
+    font-size: 11pt;
+  }
+  .inner-page .page-top, .inner-page .jump { display: none; }
+  .inner-page .fold > summary { padding: .5rem 0; }
+  .inner-page .dated, .inner-page .project { break-inside: avoid; }
+  .inner-page :is(h1, h2, h3, summary) { break-after: avoid; }
+}

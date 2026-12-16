@@ -6,79 +6,68 @@
   <meta name="color-scheme" content="light dark">
   <meta name="theme-color" media="(prefers-color-scheme: light)" content="#667A94">
   <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#121925">
-  <meta name="description" content="Bachelor’s thesis projects with downloadable briefs and enquiries about master’s projects with Andrea Papini.">
+  <meta name="description" content="Andrea Papini welcomes bachelor’s thesis students at the University of Pisa and master’s students worldwide. Explore two proposed projects and download the briefs.">
   <meta name="author" content="Andrea Papini">
   <title>Supervision · Andrea Papini</title>
-  <link rel="icon" href="assets/andrea-papini.jpg" type="image/jpeg">
+  <link rel="icon" href="favicon.ico" sizes="16x16 24x24 32x32 48x48 64x64 96x96" type="image/x-icon">
+  <link rel="icon" href="favicon.svg" sizes="any" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png" sizes="180x180">
   <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="academic-pages.css">
   <script src="details.js" defer></script>
 </head>
 <body>
-  <main class="panel sheet">
-    <header class="page-head">
-      <h1>Supervision</h1>
-      <a class="home-link" href="index.html" aria-label="Andrea Papini, home">Home</a>
+  <main class="panel sheet inner-page">
+    <header class="page-top">
+      <a class="back" href="index.html" aria-label="Andrea Papini, home"><span aria-hidden="true">←</span> Andrea Papini</a>
+      <nav class="page-nav" aria-label="Site pages">
+        <ul>
+          <li><a href="research.html">Research</a></li>
+          <li><a href="teaching.html">Teaching</a></li>
+          <li><a href="supervision.html" aria-current="page">Supervision</a></li>
+          <li><a href="cv.html">CV</a></li>
+          <li><a href="about.html">About &amp; news</a></li>
+        </ul>
+      </nav>
+      <details class="small-menu">
+        <summary>Pages</summary>
+        <nav class="page-nav" aria-label="Site pages">
+          <ul>
+            <li><a href="research.html">Research</a></li>
+            <li><a href="teaching.html">Teaching</a></li>
+            <li><a href="supervision.html" aria-current="page">Supervision</a></li>
+            <li><a href="cv.html">CV</a></li>
+            <li><a href="about.html">About &amp; news</a></li>
+          </ul>
+        </nav>
+      </details>
     </header>
 
-    <div class="illustrated">
-      <div>
-        <p>At Chalmers University of Technology and the University of Gothenburg,
-          I supervised bachelor’s projects on random shapes and Brownian motion.
-          The project briefs are available below.</p>
-        <p>I welcome enquiries about master’s projects.
-          <a class="email-link" href="mailto:apapini93@gmail.com" aria-label="Email Andrea Papini" title="Email Andrea Papini">
-            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                 stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-              <rect x="2" y="4.5" width="20" height="15" rx="2.5"></rect>
-              <path d="M3 6.5 11 13a1.6 1.6 0 0 0 2 0l8-6.5"></path>
-            </svg> Email me
-          </a> to discuss your interests and possible topics.</p>
+    <div class="opening">
+      <h1>Supervision</h1>
+      <div class="copy">
+        <p>I’m available to supervise <strong>bachelor’s theses</strong> at the University of Pisa and <strong>master’s theses</strong> for students at any university worldwide.</p>
+        <p class="invitation"><a class="plain-link" href="mailto:apapini93@gmail.com" aria-label="Email me about a thesis" title="Email Andrea Papini"> <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"> <rect x="2" y="4.5" width="20" height="15" rx="2.5"></rect> <path d="M3 6.5 11 13a1.6 1.6 0 0 0 2 0l8-6.5"></path> </svg> Email me about a thesis</a></p>
       </div>
-      <img src="assets/sword-in-the-stone.webp" width="1015" height="570"
-           alt="Arthur reaching for the sword set in an anvil">
+      <img src="assets/sword-in-the-stone.webp" width="1015" height="570" alt="Arthur reaching for the sword set in an anvil">
     </div>
 
-    <details class="fold" id="bachelor-projects" open>
-      <summary>Bachelor’s projects in Gothenburg</summary>
-      <div class="fold-content">
-        <ul class="course-list">
-          <li id="random-shapes">
-            <h3>Simulations of random shapes</h3>
-            <p class="meta">MVEX11-26-24</p>
-            <p>What kinds of shapes appear when the radius of a circle varies at random?
-              The project uses random Fourier series to build and simulate deformations,
-              with examples motivated by the motion of cells and the shapes of ice droplets.</p>
-            <p class="resource-links">
-              <a href="assets/random-shapes.pdf" aria-label="Random shapes project brief (PDF)">Project brief (PDF)</a>
-              <a href="https://chalmers.instructure.com/courses/38795/pages/mvex11-26-24-simulering-av-slumpmassiga-former?module_item_id=633000"
-                 aria-label="Random shapes project page on Canvas">Canvas project page</a>
-            </p>
-          </li>
-          <li id="fourier-geometry">
-            <h3>Stochastics, Fourier analysis and geometry</h3>
-            <p class="meta">MVEX11-26-23</p>
-            <p>How does the motion of a Brownian particle relate to the heat equation?
-              The project starts on the real line, then asks what changes when the particle
-              moves on a curved space such as a circle.</p>
-            <p class="resource-links">
-              <a href="assets/stochastics-fourier-geometry.pdf" aria-label="Stochastics, Fourier analysis and geometry project brief (PDF)">Project brief (PDF)</a>
-              <a href="https://chalmers.instructure.com/courses/38795/pages/mvex11-26-23-brownsk-rorelse-varmeledning?module_item_id=632996"
-                 aria-label="Stochastics, Fourier analysis and geometry project page on Canvas">Canvas project page</a>
-            </p>
-          </li>
-        </ul>
-      </div>
-    </details>
-
-    <nav class="page-nav" aria-label="Site pages">
-      <ul>
-        <li><a href="research.html">Research</a></li>
-        <li><a href="teaching.html">Teaching</a></li>
-        <li><a href="supervision.html" aria-current="page">Supervision</a></li>
-        <li><a href="cv.html">Curriculum vitae</a></li>
-        <li><a href="about.html">About &amp; news</a></li>
-      </ul>
-    </nav>
+    <section class="section" id="bachelor-projects">
+      <h2>Bachelor’s thesis topics in Pisa</h2>
+      <p class="proposal-note">I originally proposed these two projects at Chalmers University of Technology and the University of Gothenburg. You can now pursue either topic for your bachelor’s thesis in Pisa.</p>
+      <article class="project" id="random-shapes">
+        <h3>Simulations of random shapes</h3>
+        <p class="meta">Gothenburg project · MVEX11-26-24</p>
+        <p>What kinds of shapes appear when the radius of a circle varies at random? The project uses random Fourier series to build and simulate deformations, with examples motivated by the motion of cells and the shapes of ice droplets.</p>
+        <p class="resource-links"> <a href="assets/random-shapes.pdf" aria-label="Random shapes project brief (PDF)">Project brief (PDF)</a> <a href="https://chalmers.instructure.com/courses/38795/pages/mvex11-26-24-simulering-av-slumpmassiga-former?module_item_id=633000" aria-label="Random shapes project page on Canvas">Original Canvas page</a> </p>
+      </article>
+      <article class="project" id="fourier-geometry">
+        <h3>Stochastics, Fourier analysis and geometry</h3>
+        <p class="meta">Gothenburg project · MVEX11-26-23</p>
+        <p>How does the motion of a Brownian particle relate to the heat equation? The project starts on the real line, then asks what changes when the particle moves on a curved space such as a circle.</p>
+        <p class="resource-links"> <a href="assets/stochastics-fourier-geometry.pdf" aria-label="Stochastics, Fourier analysis and geometry project brief (PDF)">Project brief (PDF)</a> <a href="https://chalmers.instructure.com/courses/38795/pages/mvex11-26-23-brownsk-rorelse-varmeledning?module_item_id=632996" aria-label="Stochastics, Fourier analysis and geometry project page on Canvas">Original Canvas page</a> </p>
+      </article>
+    </section>
   </main>
 </body>
 </html>
