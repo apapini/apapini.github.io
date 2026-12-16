@@ -2,7 +2,7 @@
 :root {
   color-scheme: light;
   --background: #667A94;
-  --cherub-ink: rgb(11 34 63 / 43%);
+  --cherub-ink: rgb(11 34 63 / 27%);
   --paper: #F6F0E5;
   --ink: #293244;
   --heading: #364D6C;
@@ -17,7 +17,7 @@
   :root {
     color-scheme: dark;
     --background: #121925;
-    --cherub-ink: rgb(230 186 130 / 25%);
+    --cherub-ink: rgb(230 186 130 / 17%);
     --paper: #232E40;
     --ink: #F1EBDE;
     --heading: #F1EBDE;
@@ -108,11 +108,21 @@ a:hover {
   padding: 1.6875rem;
 }
 
-/* The ornaments sit behind the opaque card, entirely in the blue margins. */
+/* Center the card in the available height, including on short laptops. */
+@media screen and (min-width: 43.751rem) {
+  .home-page {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    min-height: 100svh;
+  }
+}
+
 .home-stage {
   position: relative;
   width: min(41rem, calc(100% - 2rem));
-  margin: clamp(2rem, calc(14vw - 1.75rem), 15rem) auto 3rem;
+  margin: 1.5rem auto;
 }
 
 @media screen and (min-width: 52rem) and (forced-colors: none) {
@@ -121,10 +131,12 @@ a:hover {
     --cherub-shape: url("cherubino.png");
   }
 
-  .home-stage::before,
   .home-stage::after {
     content: "";
     position: absolute;
+    bottom: 0;
+    left: 0;
+    transform: translate(-79%, 34%) rotate(18deg);
     width: var(--cherub-size);
     height: var(--cherub-size);
     pointer-events: none;
@@ -133,27 +145,15 @@ a:hover {
     mask: var(--cherub-shape) center / contain no-repeat;
   }
 
-  .home-stage::before {
-    top: 0;
-    right: 0;
-    transform: translate(79%, -41%) rotate(-18deg);
-  }
-
-  .home-stage::after {
-    bottom: 0;
-    left: 0;
-    transform: translate(-79%, 34%) rotate(18deg);
-  }
-
   @supports not ((mask-image: none) or (-webkit-mask-image: none)) {
-    .home-stage::before,
-    .home-stage::after {
-      display: none;
-    }
+    .home-stage::after { display: none; }
   }
 }
 
-/* The homepage card has a 600px interior split 60/40. */
+@media screen and (max-height: 46rem) {
+  .home-stage::after { transform: translate(-79%, -6%) rotate(18deg); }
+}
+
 .home-card {
   position: relative;
   z-index: 1;
@@ -163,37 +163,22 @@ a:hover {
   line-height: 1.2;
 }
 
-.identity {
-  padding-right: 1rem;
-}
-
-.identity h1 {
-  color: var(--ink);
-  font-family: "Snell Roundhand", Garamond, Baskerville, "Times New Roman", serif;
-}
-
-.identity a {
-  color: inherit;
-  text-decoration: none;
-}
-
-.identity a:hover,
-.identity a:focus-visible {
-  color: var(--link);
-  text-decoration: underline;
-}
+.identity { padding-right: 1rem; }
+.identity h1 { font-size: 2rem; color: var(--ink); }
+.identity a { color: inherit; text-decoration: none; }
+.identity a:hover, .identity a:focus-visible { color: var(--link); text-decoration: underline; }
 
 .name-row {
   display: flex;
   align-items: center;
   flex-wrap: wrap;
-  gap: 0.4rem;
+  gap: .4rem;
 }
 
 .email-link {
   display: inline-flex;
   align-items: center;
-  gap: 0.35em;
+  gap: .35em;
   vertical-align: middle;
   min-height: 1.75rem;
 }
@@ -205,118 +190,83 @@ a:hover {
   color: var(--link);
 }
 
-.name-row .email-link:hover,
-.name-row .email-link:focus-visible {
-  color: var(--ink);
+.name-row .email-link:hover, .name-row .email-link:focus-visible { color: var(--ink); }
+.affiliation { margin-top: .31rem; }
+.affiliation p { margin: 0; }
+.affiliation .role { font-size: 1.25rem; }
+.affiliation .meta { margin: .05rem 0 .2rem; }
+.specialty {
+  max-width: 20.1rem;
+  margin: .75rem 0 .375rem;
+  font-size: 1.125rem;
+  font-style: italic;
+  line-height: 1.28;
+  color: var(--heading);
 }
-
-.affiliation p {
-  margin: 0;
-}
-
-.affiliation .role {
-  font-size: 1.25rem;
-}
-
 .office {
-  margin: 0.65rem 0 0.5rem;
+  margin: 0;
+  color: var(--quiet);
   font-size: 1rem;
   line-height: 1.3;
 }
-
 .office a {
   display: flex;
-  width: fit-content;
   align-items: flex-start;
-  gap: 0.36rem;
+  width: fit-content;
+  gap: .36rem;
 }
-
 .office svg {
   flex: none;
-  margin-top: 0.16rem;
+  margin-top: .16rem;
   color: var(--link);
 }
-
-.street {
-  white-space: nowrap;
-}
+.street { white-space: nowrap; }
 
 .icon-row {
   display: flex;
   align-items: center;
   flex-wrap: wrap;
-  gap: 0.1rem;
+  gap: .1rem;
   list-style: none;
   padding: 0;
-  margin: 0 0 0 -0.375rem;
+  margin: 0 0 0 -.375rem;
   font-size: 1rem;
 }
-
 .icon-row a {
   display: flex;
   align-items: center;
   justify-content: center;
   min-width: 2.125rem;
   min-height: 2.125rem;
-  gap: 0.32rem;
+  gap: .32rem;
 }
-
-.icon-row svg {
-  flex: none;
-}
-
-.icon-row img {
-  width: 1.1875rem;
-  height: 1.1875rem;
-}
-
-.icon-row a:hover svg,
-.icon-row a:focus-visible svg,
-.icon-row a:hover img,
-.icon-row a:focus-visible img {
-  transform: scale(1.12);
-}
-
-.profiles li:last-child a {
-  padding-left: 0.36rem;
-}
-
-.interests {
-  justify-content: center;
-  gap: 0.45rem;
-  margin: 0.55rem 0 0;
-}
-
+.icon-row svg { flex: none; }
+.icon-row img { width: 1.1875rem; height: 1.1875rem; }
+.icon-row a:is(:hover, :focus-visible) :is(svg,img) { transform: scale(1.12); }
+.profiles li:last-child a { padding-left: .36rem; }
+.interests { justify-content: center; gap: .125rem; margin: .5rem 0 0; }
 .interests a {
+  flex-direction: column;
+  min-width: 3.0625rem;
+  min-height: 2.75rem;
+  gap: .375rem;
   color: var(--ink);
+  text-decoration: none;
 }
+.interests a:is(:hover,:focus-visible) { color: var(--link); }
+.interests a span { display: none; }
 
-.interests a:hover,
-.interests a:focus-visible {
-  color: var(--link);
-}
-
-.home-nav {
-  margin: 1.75rem 0 0;
-}
-
-.home-nav ul {
-  margin: 0;
-  padding: 0;
-  list-style: none;
-}
-
+.home-nav { margin: .875rem 0; }
+.home-nav ul { margin: 0; padding: 0; list-style: none; }
 .home-nav a {
-  font-size: 1.25rem;
-  line-height: 1.17;
+  color: var(--link);
+  font-size: 1.21875rem;
+  line-height: 1.36;
+  text-decoration: none;
 }
+.home-nav a:is(:hover,:focus-visible) { color: var(--ink); text-decoration: underline; }
 
-.portrait-column {
-  align-self: center;
-  width: 100%;
-  min-width: 0;
-}
-
+.portrait-column { align-self: center; width: 100%; min-width: 0; }
 .portrait-frame {
   position: relative;
   width: 100%;
@@ -324,30 +274,88 @@ a:hover {
   -webkit-touch-callout: none;
   user-select: none;
 }
-
-.portrait {
+.portrait, .portrait-animation {
   width: 100%;
   aspect-ratio: 3 / 4;
   object-fit: cover;
-  object-position: 55% 44%;
-  border-radius: 1rem;
+  border-radius: inherit;
   pointer-events: none;
 }
-
-/* Overlay the loaded GIF so the card keeps its dimensions. */
+.portrait { object-position: 55% 44%; }
 .portrait-animation {
   position: absolute;
   inset: 0;
-  width: 100%;
   height: 100%;
-  object-fit: cover;
   object-position: 55% center;
-  border-radius: 1rem;
-  pointer-events: none;
+}
+.portrait-animation[hidden] { display: none; }
+
+/* On phones the identity and the portrait share the first row. */
+@media (max-width: 43.75rem) {
+  .home-stage { width: min(28rem, calc(100% - 2rem)); }
+  .home-card {
+    grid-template-columns: minmax(0,1fr) 6.625rem;
+    column-gap: .8125rem;
+    align-items: center;
+  }
+  .identity, .portrait-column { display: contents; }
+  .profile-intro { grid-column: 1; grid-row: 1; }
+  .portrait-frame { grid-column: 2; grid-row: 1; border-radius: .75rem; }
+  .specialty, .profiles, .home-nav, .office, .interests { grid-column: 1 / 3; }
+  .name-row { gap: 0; justify-content: space-between; }
+  .name-row h1 { font-size: 1.6875rem; }
+  .name-row .email-link { width: 2.3rem; height: 2.5rem; }
+  .affiliation { margin-top: .125rem; font-size: 1.03125rem; line-height: 1.25; }
+  .affiliation .role { font-size: 1.125rem; line-height: 1.15; }
+  .affiliation .meta { font-size: .966rem; margin: .125rem 0 .25rem; }
+  .specialty { margin: 1.125rem 0 .5rem; max-width: none; }
+  .profiles { margin: 0 0 0 -.5rem; justify-content: space-between; gap: 0; }
+  .profiles a { min-width: 2.75rem; min-height: 2.75rem; }
+  .home-nav { margin: .75rem 0 1.125rem; border-top: 1px solid var(--rule); }
+  .home-nav li { border-bottom: 1px solid var(--rule); }
+  .home-nav a {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    font-size: 1.1875rem;
+    min-height: 2.9rem;
+    gap: .35rem;
+  }
+  .home-nav a::after {
+    content: "";
+    border-right: 1.4px solid currentColor;
+    border-top: 1.4px solid currentColor;
+    width: .34rem;
+    height: .34rem;
+    margin-right: .4rem;
+    transform: rotate(45deg);
+    flex: none;
+  }
+  .interests { justify-content: space-between; margin: 1.125rem .25rem 0; }
+  .interests a span { display: block; color: var(--quiet); font-size: .94rem; }
+  .interests :is(svg, img) { height: 1.1875rem; }
 }
 
-.portrait-animation[hidden] {
-  display: none;
+@media (max-width: 24rem) {
+  .home-card { grid-template-columns: minmax(0,1fr) 5.75rem; column-gap: .625rem; }
+  .name-row h1 { font-size: 1.55rem; }
+  .name-row .email-link { width: 2.1rem; }
+}
+@media (max-width: 22.4rem) {
+  .home-card.panel { padding: .92rem; grid-template-columns: minmax(0,1fr) 5rem; }
+  .name-row h1 { font-size: 1.43rem; }
+  .name-row .email-link { width: 2rem; }
+  .affiliation { font-size: 1rem; }
+  .profiles a { min-width: 2.55rem; }
+  .profiles li:last-child a { padding-left: 0; }
+  .interests { margin-inline: 0; }
+  .interests a { min-width: 2.65rem; }
+}
+@media (max-width: 19.9rem) {
+  .home-card { display: block; }
+  .profile-intro { margin-bottom: .8rem; }
+  .portrait-frame { max-width: 9rem; margin: 1rem auto; }
+  .profiles, .interests { justify-content: flex-start; }
 }
 
 /* Every inner page is an ordinary HTML document in the same frame. */
@@ -595,42 +603,7 @@ ol.entries li::marker {
 }
 
 @media (max-width: 43.75rem) {
-  .home-stage,
-  .sheet {
-    margin: 1.5rem auto;
-  }
-
-  .home-stage {
-    width: min(28rem, calc(100% - 2rem));
-  }
-
-  .home-card {
-    grid-template-columns: 1fr;
-    gap: 1.25rem;
-  }
-
-  .identity {
-    padding: 0;
-  }
-
-  .icon-row a {
-    min-width: clamp(2rem, 9.5vw, 2.5rem);
-    min-height: 2.5rem;
-  }
-
-  .home-nav {
-    margin-top: 1rem;
-  }
-
-  .home-nav a {
-    display: inline-block;
-    padding-block: 0.12rem;
-  }
-
-  .portrait-column {
-    width: min(100%, 16rem);
-    justify-self: center;
-  }
+  .sheet { margin: 1.5rem auto; }
 }
 
 @media (max-width: 34rem) {
@@ -682,6 +655,7 @@ ol.entries li::marker {
     box-shadow: none;
   }
 
+  .home-stage::after,
   .home-link,
   .page-nav,
   .small-action,
