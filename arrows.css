@@ -1,0 +1,36 @@
+/* The phone menu keeps the original right-aligned chevrons. */
+.home-nav a.has-arrow {
+  --spark: #B17423;
+  --glint: #955020;
+  gap: .52rem;
+}
+.home-nav a.has-arrow::after { content: none; }
+.home-nav .nav-arrow {
+  display: block;
+  flex: none;
+  width: 1.25rem;
+  height: 1.25rem;
+  color: var(--link);
+  overflow: visible;
+  pointer-events: none;
+}
+.nav-arrow .trail, .nav-arrow .stars { fill: var(--spark); }
+.nav-arrow .glint { fill: var(--glint); }
+.home-nav a.is-turning { color: var(--ink); text-decoration: none; }
+.home-nav a.is-turning .nav-arrow { color: var(--title); }
+
+@media (prefers-color-scheme: dark) {
+  .home-nav a.has-arrow {
+    --spark: #EBB861;
+    --glint: #FFF3CE;
+  }
+}
+@media (min-width: 43.751rem) {
+  .home-nav a.has-arrow { display: inline-flex; align-items: center; vertical-align: top; }
+  .home-nav a.has-arrow:not(:hover):not(:focus-visible):not(.is-turning) .nav-arrow {
+    opacity: 0;
+  }
+}
+@media print {
+  .home-nav .nav-arrow { display: none; }
+}
