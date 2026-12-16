@@ -44,7 +44,7 @@ strong {font-weight:600;}
   color:var(--title);
   text-wrap:balance;
 }
-.affiliation .meta {font-size:.955rem; margin:.05rem 0 .36rem;}
+.affiliation .role {margin-bottom:.32rem;}
 .specialty {
   color:var(--topic);
   font:italic 400 1.275rem/1.21 var(--serif);
@@ -61,7 +61,7 @@ strong {font-weight:600;}
   .name-row .email-link {width:2.08rem;}
   .affiliation {font-size:.972rem; margin-top:.22rem; line-height:1.3;}
   .affiliation .role {font-size:1.18rem; line-height:1.11;}
-  .affiliation .meta {margin:.13rem 0 .36rem; font-size:.915rem;}
+  .affiliation .role {margin-bottom:.28rem;}
   .specialty {font-size:1.24rem; margin:.98rem 0 .26rem;}
   .home-nav {margin:.74rem 0 1.1rem;}
   .home-nav a {font-size:1.1rem; line-height:1.25; min-height:2.93rem;}
@@ -86,7 +86,7 @@ strong {font-weight:600;}
 .inner-page.sheet {font:400 1.25rem/1.375 var(--serif);}
 .inner-page h1 {font-size:2.25rem; line-height:1.11; font-weight:500; color:var(--title); letter-spacing:-.017em;}
 .inner-page h2 {font-size:1.6875rem; font-weight:500; letter-spacing:-.01em; color:var(--heading); line-height:1.18; margin-bottom:.93rem;}
-.inner-page h3, .inner-page #earlier-teaching .dated h3, .inner-page .fold-content .dated h3 {
+.inner-page h3, .inner-page .fold-content .dated h3 {
   font:600 1.375rem/1.17 var(--serif); color:var(--title); letter-spacing:-.006em;
 }
 .inner-page .back,.inner-page .page-nav a,.inner-page .page-top .small-menu summary,.inner-page .jump,
@@ -136,7 +136,6 @@ strong {font-weight:600;}
 /* Teaching and supervision */
 .inner-page .series {font-weight:600; color:var(--topic);}
 .inner-page .teaching-role {white-space:nowrap;}
-.inner-page #earlier-teaching .fold-content {margin:.63rem 0 1.3rem;}
 .inner-page .thesis-options p {font:400 1.02rem/1.32 var(--sans); margin:0;}
 .inner-page .thesis-options p+p {margin-top:.27rem;}
 .inner-page .thesis-options p span {margin:0 .14em; color:var(--quiet);}
@@ -170,7 +169,7 @@ strong {font-weight:600;}
   .inner-page.sheet {font-size:1.1875rem; line-height:1.36;}
   .inner-page h1 {font-size:2rem;}
   .inner-page h2 {font-size:1.5rem; margin-bottom:.8rem;}
-  .inner-page h3, .inner-page #earlier-teaching .dated h3, .inner-page .fold-content .dated h3,
+  .inner-page h3, .inner-page .fold-content .dated h3,
   .inner-page .earlier-news .dated h3 {font-size:1.25rem;}
   .inner-page .date {font-size:.875rem;}
   .inner-page .dated .date {margin-top:0; margin-bottom:.275rem;}
@@ -200,6 +199,22 @@ strong {font-weight:600;}
 }
 .inner-page h2, .inner-page h3 {text-wrap:balance;}
 .inner-page p {text-wrap:pretty;}
+
+/* Academic page introductions, resources and CV links */
+.inner-page .section .campus {margin:-.46rem 0 1.05rem;}
+.inner-page .master-note {margin:.84rem 0 0; color:var(--ink);}
+.inner-page .copy .master-note + p {margin-top:.34rem}
+.inner-page .cv-links {margin-top:.65rem; color:var(--quiet);}
+.inner-page .cv-links a:first-child {margin-right:.27rem}
+.inner-page .cv-links a:last-child {margin-left:.27rem}
+.inner-page .lead {font-size:1.41rem;color:var(--title);line-height:1.235;letter-spacing:-.006em;margin:.48em 0;}
+.inner-page .student-credit {margin-top:.25rem;}
+.inner-page .project .resource-links {column-gap:1rem;}
+.inner-page .project .resource-links a {white-space:nowrap;}
+@media (max-width: 35rem) {
+.inner-page .lead {font-size:1.275rem;}
+.inner-page .resource-links {font-size:.944rem;}
+}
 
 @media print {
   :root {

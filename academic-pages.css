@@ -260,13 +260,6 @@
 .inner-page .page-top>.page-nav ul { justify-content: flex-end; }
 .inner-page .jump+.research-topics { margin-top: 0; }
 .inner-page .research-topics+.section { padding-top: 0; margin-top: 1.28rem; }
-.inner-page #earlier-teaching .dated h3 {
-  margin: 0;
-  font-size: 1.225rem;
-  font-weight: normal;
-}
-.inner-page #earlier-teaching .dated .meta { margin: .28rem 0 0; }
-.inner-page #earlier-teaching .fold-content { margin: .47rem 0 1.15rem; }
 .inner-page .proposal-note { margin: 0 0 1.15rem; }
 .inner-page .project+.project {
   padding-top: 1.15rem;
@@ -330,7 +323,10 @@
 .inner-page .pisa-story h3 { font-size: 1.28rem; }
 .inner-page .pisa-story p { margin: .25rem 0 .1rem; }
 .inner-page .pisa-story .date { margin: 0 0 .28rem; }
-.inner-page .earlier-news { margin-top: 1.12rem; }
+.inner-page .earlier-news { margin-top: 1.48rem; }
+@media (max-width: 35rem) {
+  .inner-page .earlier-news { margin-top: 1.18rem; }
+}
 .inner-page .earlier-news .dated + .dated { margin-top: .88rem; }
 .inner-page .earlier-news .dated p { margin-top: 0; }
 

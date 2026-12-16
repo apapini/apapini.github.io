@@ -13,10 +13,10 @@
   <link rel="icon" href="favicon.ico" sizes="16x16 24x24 32x32 48x48 64x64 96x96" type="image/x-icon">
   <link rel="icon" href="favicon.svg" sizes="any" type="image/svg+xml">
   <link rel="apple-touch-icon" href="apple-touch-icon.png" sizes="180x180">
-  <link rel="stylesheet" href="style.css?v=20261216-5">
-  <link rel="stylesheet" href="academic-pages.css?v=20261216-5">
-  <script src="details.js?v=20261216-5" defer></script>
-  <link rel="stylesheet" href="typography.css?v=20261216-5">
+  <link rel="stylesheet" href="style.css?v=20261216-6">
+  <link rel="stylesheet" href="academic-pages.css?v=20261216-6">
+  <script src="details.js?v=20261216-6" defer></script>
+  <link rel="stylesheet" href="typography.css?v=20261216-6">
 </head>
 <body>
   <main class="panel sheet inner-page">
@@ -47,8 +47,8 @@
 
     <section class="bio-intro" id="about" aria-label="Biography">
       <h1>About &amp; news</h1>
-      <p>I am a postdoc in applied mathematics at the <a href="https://www.unipi.it/en/">University of Pisa</a>, where I hold a <i lang="it">contratto di ricerca</i> in the <a href="https://www.dm.unipi.it/en/">Department of Mathematics</a>.</p>
-      <p>I work on <a href="https://web.dm.unipi.it/trevisan/en/projects/OTODDLE.html">OTODDLE</a>, the FIS 3 project led by <a href="https://web.dm.unipi.it/trevisan/en/">Dario Trevisan</a>. We use optimal transport and large deviations to study the mathematical foundations of deep learning.</p>
+      <p class="lead">My research ranges from how raindrops form to how neural networks learn.</p>
+      <p>I’m a postdoc at the University of Pisa, where I work on <a href="https://web.dm.unipi.it/trevisan/en/projects/OTODDLE.html">OTODDLE</a>, a FIS 3 project led by <a href="https://web.dm.unipi.it/trevisan/en/">Dario Trevisan</a>.</p>
       <a class="plain-link" href="mailto:apapini93@gmail.com" aria-label="Email me" title="Email Andrea Papini"> <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"> <rect x="2" y="4.5" width="20" height="15" rx="2.5"></rect> <path d="M3 6.5 11 13a1.6 1.6 0 0 0 2 0l8-6.5"></path> </svg> Email me</a>
     </section>
 
@@ -63,42 +63,36 @@
     </div>
 
     <section class="section" id="news" aria-labelledby="news-title">
-      <h2 id="news-title">Latest news</h2>
+      <h2 id="news-title">News</h2>
       <article class="pisa-story" id="pisa">
         <div>
           <p class="date"><time datetime="2026-12">December 2026</time></p>
           <h3>Back in Pisa</h3>
-          <p class="body-copy">I’ve returned to the University of Pisa, where I studied for my bachelor’s and master’s degrees. My <a href="research.html">research</a> now explores how a neural network’s architecture shapes its loss landscape.</p>
+          <p class="body-copy">After my postdoc in Gothenburg, I’ve returned to the university where I earned my bachelor’s and master’s degrees.</p>
         </div>
         <img src="assets/merlin-travelling.jpg" width="528" height="391" alt="Merlin travelling in a red cap and sunglasses, trailing sparks">
       </article>
-    </section>
-
-    <section class="section earlier-news">
-      <h2>Earlier news</h2>
-      <div class="dated long-date">
-        <div class="date">
-          <time datetime="2026-07">July 2026</time>
+      <div class="section earlier-news">
+        <div class="dated long-date">
+          <div class="date"><time datetime="2026-07">July 2026</time></div>
+          <div>
+            <h3><a href="research.html#phase-separation">Stochastic phase separation driven by transport noise</a></h3>
+            <p><a href="https://arxiv.org/abs/2607.24326">Preprint</a> with A. Di Primio and L. Scarpa.</p>
+          </div>
         </div>
-        <div>
-          <h3><a href="research.html#phase-separation">Stochastic phase separation driven by transport noise</a></h3>
-          <p>New preprint with A. Di Primio and L. Scarpa. <a href="https://arxiv.org/abs/2607.24326">arXiv</a></p>
+        <div class="dated long-date">
+          <div class="date">Spring 2026</div>
+          <div>
+            <h3><a href="teaching.html#computational-sdes">Computational Methods for SDEs</a></h3>
+            <p>Teaching assistant at Chalmers and the University of Gothenburg. <a href="https://chalmers.instructure.com/courses/38327">Course page</a></p>
+          </div>
         </div>
-      </div>
-      <div class="dated long-date">
-        <div class="date">Spring 2026</div>
-        <div>
-          <h3><a href="teaching.html#computational-sdes">Computational Methods for SDEs</a></h3>
-          <p>Teaching assistant at Chalmers and the University of Gothenburg. <a href="https://chalmers.instructure.com/courses/38327">Course page</a></p>
-        </div>
-      </div>
-      <div class="dated long-date">
-        <div class="date">
-          <time datetime="2025-10">October 2025</time>
-        </div>
-        <div>
-          <h3>Bachelor’s thesis proposals in Gothenburg</h3>
-          <p>I proposed projects on <a href="supervision.html#random-shapes">simulating random shapes</a> and <a href="supervision.html#fourier-geometry">Brownian motion and the heat equation</a>. Both topics are now available in Pisa.</p>
+        <div class="dated long-date">
+          <div class="date"><time datetime="2025-10">October 2025</time></div>
+          <div>
+            <h3>Bachelor’s thesis proposals in Gothenburg</h3>
+            <p>I proposed two projects, one on <a href="supervision.html#random-shapes">random shapes</a> and one on <a href="supervision.html#fourier-geometry">Brownian motion and the heat equation</a>.</p>
+          </div>
         </div>
       </div>
     </section>

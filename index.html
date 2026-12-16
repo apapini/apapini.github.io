@@ -43,8 +43,8 @@
   <link rel="icon" href="favicon.ico" sizes="16x16 24x24 32x32 48x48 64x64 96x96" type="image/x-icon">
   <link rel="icon" href="favicon.svg" sizes="any" type="image/svg+xml">
   <link rel="apple-touch-icon" href="apple-touch-icon.png" sizes="180x180">
-  <link rel="stylesheet" href="style.css?v=20261216-5">
-  <link rel="prefetch" href="assets/dahliabunni.gif" as="image" media="(hover: hover)">
+  <link rel="stylesheet" href="style.css?v=20261216-6">
+  <link rel="prefetch" href="assets/portrait-hover.webp" as="image" type="image/webp" media="(hover: hover) and (prefers-reduced-motion: no-preference)">
   <style>
     /* Keep the original A in the name for selection, search and screen readers.
        The two small SVGs use the favicon lettering without the square tile. */
@@ -64,6 +64,12 @@
       }
     }
 
+    /* Align the envelope with the visible lettering, keeping the hit area in place. */
+    .name-row .email-link svg { transform: translateY(.25rem); }
+    @media (max-width: 43.75rem) {
+      .name-row .email-link svg { transform: translateY(.1875rem); }
+    }
+
     @media print, (forced-colors: active) {
       .name-row .initial {
         display: inline;
@@ -72,9 +78,9 @@
       }
     }
   </style>
-  <link rel="stylesheet" href="typography.css?v=20261216-5">
-  <link rel="stylesheet" href="arrows.css?v=20261216-5">
-  <script defer src="arrows.js?v=20261216-5"></script>
+  <link rel="stylesheet" href="typography.css?v=20261216-6">
+  <link rel="stylesheet" href="arrows.css?v=20261216-6">
+  <script defer src="arrows.js?v=20261216-6"></script>
 </head>
 <body class="home-page">
   <main class="home-stage">
@@ -93,7 +99,6 @@
           </div>
           <div class="affiliation">
             <p class="role">Postdoc in applied mathematics</p>
-            <p class="meta"><i lang="it">Contratto di ricerca</i></p>
             <p><a href="https://www.dm.unipi.it/en/">Department of Mathematics</a></p>
             <p><a href="https://www.unipi.it/en/">University of Pisa</a></p>
           </div>
@@ -148,10 +153,10 @@
         </address>
       </div>
       <div class="portrait-column">
-        <div class="portrait-frame" role="group" tabindex="0" aria-label="Portrait with a Merlin animation">
+        <div class="portrait-frame">
           <img class="portrait" src="assets/andrea-papini.jpg" width="1280" height="1414"
                alt="Andrea Papini looking out of a window">
-          <img class="portrait-animation" hidden data-src="assets/dahliabunni.gif"
+          <img class="portrait-animation" hidden data-src="assets/portrait-hover.webp"
                width="540" height="309" alt="Merlin says “Alakazam!” and changes into his wizard robes">
         </div>
         <!-- Links, flag3.png and melon.png from https://diliberti.github.io/ -->
@@ -184,7 +189,10 @@
     const frame = document.querySelector('.portrait-frame');
     const animation = frame.querySelector('.portrait-animation');
 
+    const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
+
     function playAnimation() {
+      if (reducedMotion.matches) return;
       if (!animation.hasAttribute('src')) animation.src = animation.dataset.src;
     }
 
@@ -193,9 +201,24 @@
       animation.removeAttribute('src');
     }
 
-    // Keep the photo visible while the GIF loads, even on a slow connection.
+    function syncMotionPreference() {
+      if (reducedMotion.matches) {
+        restorePortrait();
+        frame.removeAttribute('tabindex');
+        frame.removeAttribute('role');
+        frame.removeAttribute('aria-label');
+      } else {
+        frame.setAttribute('tabindex', '0');
+        frame.setAttribute('role', 'group');
+        frame.setAttribute('aria-label', 'Portrait with a Merlin animation');
+      }
+    }
+    syncMotionPreference();
+    reducedMotion.addEventListener?.('change', syncMotionPreference);
+
+    // Keep the photo visible until the animation is ready.
     animation.addEventListener('load', () => {
-      if (animation.hasAttribute('src')) animation.hidden = false;
+      if (!reducedMotion.matches && animation.hasAttribute('src')) animation.hidden = false;
     });
     animation.addEventListener('error', restorePortrait);
 
@@ -214,6 +237,7 @@
       if (frame.matches(':focus-visible')) playAnimation();
     });
     frame.addEventListener('blur', restorePortrait);
+    window.addEventListener('pagehide', restorePortrait);
     document.addEventListener('keydown', event => {
       if (event.key === 'Escape') restorePortrait();
     });

@@ -13,10 +13,10 @@
   <link rel="icon" href="favicon.ico" sizes="16x16 24x24 32x32 48x48 64x64 96x96" type="image/x-icon">
   <link rel="icon" href="favicon.svg" sizes="any" type="image/svg+xml">
   <link rel="apple-touch-icon" href="apple-touch-icon.png" sizes="180x180">
-  <link rel="stylesheet" href="style.css?v=20261216-5">
-  <link rel="stylesheet" href="academic-pages.css?v=20261216-5">
-  <script src="details.js?v=20261216-5" defer></script>
-  <link rel="stylesheet" href="typography.css?v=20261216-5">
+  <link rel="stylesheet" href="style.css?v=20261216-6">
+  <link rel="stylesheet" href="academic-pages.css?v=20261216-6">
+  <script src="details.js?v=20261216-6" defer></script>
+  <link rel="stylesheet" href="typography.css?v=20261216-6">
 </head>
 <body>
   <main class="panel sheet inner-page">
@@ -48,7 +48,7 @@
     <div class="opening">
       <h1>Research</h1>
       <div class="copy">
-        <p>I study stochastic partial differential equations and the mathematics of deep learning. At Pisa, I work with <a href="https://web.dm.unipi.it/trevisan/en/">Dario Trevisan</a> on <a href="https://web.dm.unipi.it/trevisan/en/projects/OTODDLE.html">OTODDLE</a>.</p>
+        <p>I study stochastic partial differential equations and the mathematics of deep learning. My current work explores how a neural network’s architecture shapes its loss landscape.</p>
       </div>
       <img src="assets/merlin-washing-dishes.jpg" width="1280" height="914" alt="Merlin conducting a tub full of floating dishes">
     </div>
@@ -61,9 +61,9 @@
 
     <div class="list-set research-topics">
       <details class="fold" id="interests">
-        <summary>Research interests and earlier work</summary>
+        <summary>Current projects and earlier work</summary>
         <div class="fold-content">
-          <p>OTODDLE stands for Optimal Transport and Large Deviations for Deep Learning Theory. I study large deviations and stochastic partial differential equations (SPDEs) using both theoretical and numerical methods, with a focus on the loss landscapes of deep neural networks.</p>
+          <p>I work with <a href="https://web.dm.unipi.it/trevisan/en/">Dario Trevisan</a> on <a href="https://web.dm.unipi.it/trevisan/en/projects/OTODDLE.html">OTODDLE</a> (Optimal Transport and Large Deviations for Deep Learning Theory). I use theoretical and numerical methods to study large deviations and stochastic partial differential equations (SPDEs).</p>
           <p>I also study deterministic and stochastic partial differential equations on manifolds. I use differential geometry, stochastic analysis and spectral methods to understand how random transformations of a manifold describe an evolving surface.</p>
           <p>My earlier work asked how turbulence affects coagulation in the formation of rain and planetoids. I used SPDE models and noise-induced model reduction to study the link between eddy diffusion in the velocity field and enhanced coagulation.</p>
         </div>
@@ -76,7 +76,7 @@
         <div class="date">Mathematical physics</div>
         <div>
           <h3><a class="work-title" href="https://doi.org/10.1016/j.physd.2023.133726">Turbulence enhancement of coagulation: the role of eddy diffusion in velocity</a></h3>
-          <p>We used a stochastic model and simulations to quantify how much faster particles coagulate as turbulence increases.</p>
+          <p>We used a stochastic model and simulations to measure how turbulence speeds up particle coagulation.</p>
           <p class="meta"><strong class="author">A. Papini</strong>, F. Flandoli and R. Huang · <cite>Physica D</cite> (2023) · <a href="https://doi.org/10.5281/zenodo.8063469" aria-label="Code for the coagulation paper on Zenodo">Code</a></p>
         </div>
       </article>
@@ -84,8 +84,8 @@
         <div class="date">Stochastic numerics</div>
         <div>
           <h3><a class="work-title" href="https://doi.org/10.3934/jcd.2025008">Diffusive behavior of transport noise on S²</a></h3>
-          <p>Our simulations with the Zeitlin scheme show how suitably scaled transport noise can dissipate energy on the sphere while preserving enstrophy.</p>
-          <p class="meta">S. Ephrati, E. Jansson and <strong class="author">A. Papini</strong> · <cite>Journal of Computational Dynamics</cite> (2026) · <a href="https://zenodo.org/records/19480697" aria-label="Code for the transport noise paper on Zenodo">Code</a></p>
+          <p>In our Zeitlin simulations, suitably scaled transport noise dissipates energy on the sphere while preserving enstrophy.</p>
+          <p class="meta">S. Ephrati, E. Jansson and <strong class="author">A. Papini</strong> · <cite>Journal of Computational Dynamics</cite> (2026)<br><a href="https://arxiv.org/pdf/2508.02707" aria-label="Preprint (PDF) for Diffusive behavior of transport noise on S²">Preprint (PDF)</a> · <a href="https://zenodo.org/records/19480697" aria-label="Code for the transport noise paper on Zenodo">Code</a></p>
         </div>
       </article>
       <article class="dated highlight" id="eva-optimizer">
@@ -93,8 +93,9 @@
         <div>
           <h3><a class="work-title" href="https://link.springer.com/chapter/10.1007/978-3-032-31666-0_8">Eva Optimizer: Escaping Low-Curvature Traps in Deep Learning</a></h3>
           <p>We designed Eva to switch between Adam and scaled gradient steps as the curvature of the loss landscape changes.</p>
-          <p class="meta">A. Di Cecco, C. Metta, <strong class="author">A. Papini</strong> et al. · <cite>ICPR&nbsp;2026</cite></p>
-          <p class="award"><svg class="ribbon" aria-hidden="true" width="17" height="19" viewBox="0 0 20 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5.2 13.2 3.5 22l6.5-3.6 6.5 3.6-1.7-8.8"/><circle cx="10" cy="8" r="6.8"/><path d="m10 4.1 1.1 2.4 2.6.4-1.9 1.8.4 2.6-2.2-1.2-2.3 1.2.5-2.6-2-1.8 2.7-.4Z" fill="currentColor" stroke="none"/></svg> <a href="https://iapr.org/awards/icpr-awards/p-zamperoni-award/">IAPR Piero Zamperoni Best Student Paper Award</a></p>
+          <p class="meta">A. Di Cecco, C. Metta, <strong class="author">A. Papini</strong> et al. · <cite>ICPR 2026</cite></p>
+          <p class="award"><svg class="ribbon" aria-hidden="true" width="17" height="19" viewBox="0 0 20 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5.2 13.2 3.5 22l6.5-3.6 6.5 3.6-1.7-8.8"></path><circle cx="10" cy="8" r="6.8"></circle><path d="m10 4.1 1.1 2.4 2.6.4-1.9 1.8.4 2.6-2.2-1.2-2.3 1.2.5-2.6-2-1.8 2.7-.4Z" fill="currentColor" stroke="none"></path></svg> <a href="https://iapr.org/docs/newsletters/2026-Vol-48-No-4.pdf#page=16" aria-label="Best Scientific Paper, Track 1, ICPR 2026 awards report (PDF)">Best Scientific Paper · Track 1</a></p>
+          <p class="meta student-credit">Antonio Di Cecco received the <a href="https://iapr.org/awards/icpr-awards/p-zamperoni-award/">Piero Zamperoni Best Student Paper Award</a>.</p>
         </div>
       </article>
     </section>
@@ -144,7 +145,7 @@
           <ol class="works">
             <li>
               <a class="work-title" href="https://link.springer.com/chapter/10.1007/978-3-032-31666-0_8">Eva Optimizer: Escaping Low-Curvature Traps in Deep Learning</a>
-              <p class="meta">A. Di Cecco, C. Metta, <strong class="author">A. Papini</strong>, M. Fantozzi, S. G. Galfrè, M. Vegliò, L. A. Bianchi, M. Parton and F. Morandin. <cite>Pattern Recognition</cite>, ICPR 2026. Winner of the <a href="https://iapr.org/awards/icpr-awards/p-zamperoni-award/">IAPR Piero Zamperoni Best Student Paper Award</a>.</p>
+              <p class="meta">A. Di Cecco, C. Metta, <strong class="author">A. Papini</strong>, M. Fantozzi, S. G. Galfrè, M. Vegliò, L. A. Bianchi, M. Parton and F. Morandin. <cite>Pattern Recognition</cite>, ICPR 2026. <a href="https://iapr.org/docs/newsletters/2026-Vol-48-No-4.pdf#page=16">Best Scientific Paper Award, Track 1</a>. Antonio Di Cecco received the <a href="https://iapr.org/awards/icpr-awards/p-zamperoni-award/">Piero Zamperoni Best Student Paper Award</a>.</p>
               <p class="topics">Machine learning and optimization</p>
             </li>
             <li>

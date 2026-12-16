@@ -31,9 +31,9 @@ This is the complete static site for [apapini.github.io](https://apapini.github.
 
 To add a paper, copy a list item in the appropriate section of `research.html` and update its title, authors, venue and links. To change the homepage portrait, replace `assets/andrea-papini.jpg` and update its image description in `index.html`.
 
-Hover over the portrait, focus it with Tab, or press and hold on a touchscreen to play `assets/dahliabunni.gif`. Moving away, releasing the touch or pressing Escape restores the photo.
+Hover over the portrait, focus it with Tab, or press and hold on a touchscreen to play `assets/portrait-hover.webp`. Moving away, releasing the touch or pressing Escape restores the photo. When reduced motion is enabled, the photo stays still and navigation is immediate.
 
-On a phone, the five menu arrows are always visible. On a desktop, hover or focus a link to see its arrow. Clicking, tapping or pressing Enter starts a single 380 ms turn and then opens the linked page. To change the timing, edit `duration` in `arrows.js`. Visitors who prefer reduced motion follow links immediately.
+On a phone, the five menu arrows are always visible. On a desktop, hover or focus a link to see its arrow. Clicking, tapping or pressing Enter starts a single 380 ms turn and then opens the linked page. To change the timing, edit `duration` in `arrows.js`.
 
 To change the email address, update the `mailto:` links in `index.html`, `about.html`, `supervision.html` and `cv.html`. The envelope icon uses the current theme's link color.
 
@@ -42,5 +42,13 @@ When changing the CV, update both the HTML and the downloadable PDF. The three p
 The first letter of Andrea uses two embedded versions of the favicon in `index.html`. The real letter remains in the heading for search, copying, printing and high contrast mode. The homepage portrait and animation use the same frame.
 
 Keep `sitemap.xml` and the existing Google verification file at the top level. The four icons below the portrait appear below the office address on phones. Their links have accessible names and tooltips in the HTML.
+
+## Previous Google Sites page
+
+The old site is separate from GitHub Pages. After the new site is live, the following notice can replace the old biography and contact details on Google Sites.
+
+> My academic website has moved to [apapini.github.io](https://apapini.github.io/). You’ll find my current research, publications, teaching and contact details there.
+
+## Credits
 
 The content and original media come from [Andrea Papini’s Google Site](https://sites.google.com/view/apapini/home). The layout and palette follow [Ivan Di Liberti’s academic site](https://diliberti.github.io/).
