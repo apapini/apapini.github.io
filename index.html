@@ -77,6 +77,20 @@
         background: none;
       }
     }
+
+    /* Five equal, evenly spaced links beneath the portrait. */
+    .icon-row.interests {
+      display: grid;
+      grid-template-columns: repeat(5, minmax(0, 1fr));
+      gap: 0;
+    }
+    .interests > li > a { min-width: 0; }
+    .interests .spectra-flag {
+      width: 1.5rem;
+      height: 1rem;
+      border-radius: .16rem;
+      forced-color-adjust: none;
+    }
   </style>
   <link rel="stylesheet" href="typography.css?v=20261216-6">
   <link rel="stylesheet" href="arrows.css?v=20261216-6">
@@ -169,6 +183,36 @@
           <li>
             <a href="https://en.wikipedia.org/wiki/Gaza_genocide" aria-label="Gaza genocide (Wikipedia)" title="Gaza genocide (Wikipedia)">
               <img src="melon.png" width="19" height="19" alt="">
+            </a>
+          </li>
+          <li>
+            <a href="https://www.lgbtmath.org/" aria-label="Spectra, association for LGBTQ+ mathematicians" title="Spectra · LGBTQ+ mathematicians">
+              <!-- Intersex-inclusive Progress Pride colours with nonbinary stripes in the ring. -->
+              <svg class="spectra-flag" width="24" height="16" viewBox="0 0 36 24" aria-hidden="true" focusable="false">
+                <defs>
+                  <linearGradient id="spectra-nb" x2="0" y2="100%">
+                    <stop offset="25%" stop-color="#fff430"/>
+                    <stop offset="25%" stop-color="#fff"/>
+                    <stop offset="50%" stop-color="#fff"/>
+                    <stop offset="50%" stop-color="#9c59d1"/>
+                    <stop offset="75%" stop-color="#9c59d1"/>
+                    <stop offset="75%" stop-color="#17141c"/>
+                  </linearGradient>
+                </defs>
+                <path fill="#e40303" d="M0 0h36v24H0z"/>
+                <path fill="#ff8c00" d="M0 4h36v20H0z"/>
+                <path fill="#ffed00" d="M0 8h36v16H0z"/>
+                <path fill="#008026" d="M0 12h36v12H0z"/>
+                <path fill="#004dff" d="M0 16h36v8H0z"/>
+                <path fill="#750787" d="M0 20h36v4H0z"/>
+                <path fill="#121113" d="M0 0h11l12 12-12 12H0z"/>
+                <path fill="#794523" d="M0 0h8.8l12 12-12 12H0z"/>
+                <path fill="#55cdfc" d="M0 0h6.6l12 12-12 12H0z"/>
+                <path fill="#f7a8b8" d="M0 0h4.4l12 12-12 12H0z"/>
+                <path fill="#fff" d="M0 0h2.2l12 12-12 12H0z"/>
+                <path fill="#ffd800" d="M0 0l12 12L0 24z"/>
+                <circle cx="5" cy="12" r="3.3" stroke="#7902aa" stroke-width="1.45" fill="url(#spectra-nb)"/>
+              </svg>
             </a>
           </li>
           <li>
